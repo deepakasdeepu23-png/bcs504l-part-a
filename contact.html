@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Deepak A S (4PM24CS034)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" width="34" height="34" alt="Portfolio logo"><span>Internship Portfolio</span></a>
+      <span class="brand-sub">BCS504L Web Technology Lab · 2026–2027</span>
+    </div>
+  </header>
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="navbar-inner">
+      <a href="index.html">Home</a>
+      <a href="preliminaries.html">Preliminaries</a>
+      <a href="organization.html">Organization</a>
+      <a href="diary.html">15-Week Diary</a>
+      <a href="technical.html">Technical Work</a>
+      <a href="outcomes.html">Outcomes</a>
+      <a href="conclusion.html">Conclusion</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="card">
+      <h2>Contact Details</h2>
+      <p><strong>Student:</strong> Deepak A S (USN: 4PM24CS034)<br>
+      <strong>Department:</strong> Computer Science and Engineering, PESITM, Shivamogga<br>
+      <strong>Course Faculty:</strong> Mr. Raghavendra K &amp; Mr. Shravan H S, Assistant Professors</p>
+    </section>
+    <section class="card">
+      <h2>Feedback Form</h2>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="field"><label for="name">Full Name *</label><input type="text" id="name" name="name" required minlength="2"></div>
+          <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required></div>
+          <div class="field"><label for="phone">Phone (10 digits)</label><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="9876543210"></div>
+          <div class="field"><label for="date">Preferred Date</label><input type="date" id="date" name="date"></div>
+        </div>
+        <div class="field">
+          <label for="role">Role *</label>
+          <select id="role" name="role" required>
+            <option value="">-- Select Role --</option>
+            <option value="faculty">Faculty / Examiner</option>
+            <option value="student">Student</option>
+            <option value="recruiter">Recruiter</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Rating</label>
+          <div class="inline-group">
+            <label><input type="radio" name="rating" value="5" checked> 5</label>
+            <label><input type="radio" name="rating" value="4"> 4</label>
+            <label><input type="radio" name="rating" value="3"> 3</label>
+          </div>
+        </div>
+        <div class="field"><label for="msg">Message *</label><textarea id="msg" name="msg" rows="4" required minlength="10"></textarea></div>
+        <div class="field"><label class="inline-group"><input type="checkbox" name="confirm" required> I confirm the information above is accurate.</label></div>
+        <button type="submit" class="btn btn-primary">Submit Feedback</button>
+      </form>
+    </section>
+    <div class="pager"><a href="conclusion.html">&larr; Conclusion</a><a href="index.html">Home &rarr;</a></div>
+  </main>
+  <footer><p>Deepak A S (4PM24CS034) · Dept. of CSE, PESITM, Shivamogga</p></footer>
+</body>
+</html>
